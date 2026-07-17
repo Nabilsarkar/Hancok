@@ -1,0 +1,568 @@
+/* common css :start */
+*{
+    margin: 0%;
+    padding: 0%;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul, li{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+width: 1320px;
+margin: 0%auto;
+}
+/* common css :end */
+
+/* headerpart start */
+.headerPart{
+    padding: 30px 0;
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+}
+/* headerpart end */
+
+/* logo Menu Part :start */
+.logomenuicon{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+width: 15%;
+}
+.menu{
+width: 70%;
+}
+.icon{
+width: 15%;
+}
+.menu ul{
+    display: flex;
+    column-gap: 35px;
+}
+.menu ul li a{
+    color:#ddd;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Bebas Neue", sans-serif;
+    transition: .4s;
+}
+.menu ul li a:hover{
+    color: rgb(164, 24, 24);
+}
+/* logomenuPart :end */
+
+/* bannerPart :start */
+#bannerpart{
+    padding-top: 345px;
+    padding-bottom: 100px;
+    background: url(../images/banner\ 1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.bannercontain{
+    color: #ddd;
+}
+.bannercontain h4{
+    font-size: 27px;
+    font-weight: 400;
+    font-family: "Bebas Neue", sans-serif;   
+}
+.bannercontain h1{
+    font-size: 60px;
+    font-weight: 600;   
+    font-family: "Bebas Neue", sans-serif;
+    padding-top: 30px;
+    padding-bottom: 140px;
+    position: relative;
+}
+.bannercontain h1::before{
+position: absolute;
+background: #ddd;
+content: " ";
+right: 63%;
+bottom: 65%;
+height: 4px;
+width: 90px;
+}
+.bannercontain a{
+    font-size: 16px;
+    font-weight: 400;  
+    color: black;
+    padding: 10px 15px;
+    background: #ddd; 
+    font-family: "Bebas Neue", sans-serif;
+}
+/* bannerPart :end */
+
+/* bannericonPart :start */
+.icon{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+.icon i{
+    color: #ddd;
+}
+.icon span{
+   color:#ddd;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Bebas Neue", sans-serif;
+}
+.bannericon{
+margin-top: 295px;
+display: flex;
+align-items: center;
+column-gap: 5px;
+color: #ddd;
+}
+.bannericon i{
+    font-size: 35px;
+}
+/* bannericonPart :end */
+
+/* sections two :start */
+
+/* about part : start */
+#aboutPart{
+    padding-top: 35px;
+    padding-bottom: 80px;
+    background: #121212;
+}
+.aboutflex{
+    display: flex;
+}
+.aboutleft{
+    width: 60%;
+}
+.aboutright{
+    width: 40%;
+    color: #ddd;
+    padding-top: 178px;
+}
+.aboutleft h3{
+    width: 518px;
+    color:#ddd;
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 60px;
+    letter-spacing: 7%;
+    font-family: "Bebas Neue", sans-serif;
+    position: relative;
+    margin-bottom: 50px;
+}
+.aboutleft h3::after {
+    position: absolute;
+    background: red;
+    content: "";
+    left: 180px;
+    top: 96px;
+    height: 4px;
+    width: 120px;
+}
+.aboutright ul li i{
+    color: red;
+    margin-right: 10px ;
+}
+.aboutright a{
+    font-size: 16px;
+    font-weight: 400;  
+    color: black;
+    padding: 30px 90px;
+    background: #ddd; 
+    font-family: "Bebas Neue", sans-serif;
+}
+.aboutright h3{
+    width: 500px;
+    color:#ddd;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 60px;
+    letter-spacing: 7%;
+    font-family: "Bebas Neue", sans-serif;
+}
+.aboutright ul li{
+    padding-bottom: 6px;
+    font-size:18px ;
+    font-weight: 400 ;
+}
+.aboutright p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 30px;  
+    padding: 10px 0;  
+}
+.aboutright a{
+    font-size: 16px;
+    font-weight: 400;  
+    color: #ddd;
+    padding: 20px 25px;
+    background:#212121; 
+    font-family: "Bebas Neue", sans-serif;
+    line-height: 10px;
+    top: 500px;
+}
+/* about part :end */
+
+/* counterup part:start */
+.containerupflex{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 15px;
+    align-items: center;
+}
+.containeriteam{
+    width: 26%;
+    padding: 26px  90px;
+    background: #212121;
+    border-radius: 0 50px 0 50px;
+    text-align: center;
+}
+.containeriteam h3{
+    color: #ddd;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 15px;
+}
+.container p {
+    color: #ddd;
+    font-size: 18px;
+}
+.container h3 i{
+    font-size: 10px ;
+    color: rgb(243, 57, 57);
+}
+.containeriteamtwo {
+    width: 25%;
+    padding: 26px  90px;
+    background: #212121;
+    border-radius: 0 50px 0 50px;
+    text-align: center;
+}
+.containeriteamthree {
+    width: 25%;
+    padding: 26px  90px;
+    background: #212121;
+    border-radius: 0 50px 0 50px;
+    text-align: center;
+}
+.containeriteamfour {
+    width: 25%;
+    padding: 26px  90px;
+    background: #212121;
+    border-radius: 0 50px 0 50px;
+    text-align: center;
+}
+
+.containeriteamtwo h3 {
+  color: #ddd;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 15px;  
+}
+.containeriteamthree h3 {
+    color: #ddd;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 15px;  
+}
+.containeriteamfour h3{
+    color: #ddd;
+    font-size: 60px;
+    font-weight: 600;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 15px;    
+
+}
+/* counterup part :end */
+/* popularPart :start */
+#popularPart{
+padding-top: 124px;
+padding-bottom: 87px;
+background: #222121;
+}
+.popularPartflex{
+    display: flex;
+    align-items: center;
+}
+
+.popularPartleft{
+ width: 50%;   
+}
+.popularPartright{
+    width: 50%;
+   color: #ddd; 
+}
+.popularPartright h3 {
+    margin-left: auto;
+    text-align: end;
+    width: 400px;
+    color:#ddd;
+    font-size: 35px;
+    font-weight: 200;
+    line-height: 50px;
+    letter-spacing: 5%;
+    font-family: "Bebas Neue", sans-serif;
+    margin-bottom: 88px;
+}
+.popularPartright h3 span{
+    position: relative;
+}
+.popularPartright h3 span::before {
+    position: absolute;
+    background: #ef0606;
+    content: "";
+    top: 86%;
+    right: 31%;
+    height: 4px;
+    width: 130px;
+}
+.popularPartright i{
+    padding: 80px ,80px;
+}
+.popularPartright i{
+    text-align: right;
+    margin-left: 180px;
+}
+/* popularPart :end */
+
+/* livePart :start */
+#livePart{
+    padding-top: 100px;
+    padding-bottom: 90px;
+    background:#121212;
+}
+.liveflex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.liveleft{
+width: 30%;
+}
+.livemiddle{
+width: 30%;
+}
+.liveright{
+width: 30%;
+}
+.liveleft {
+position: relative;
+}
+.liveleft h3 span::after{
+    position: absolute;
+    background: #ef0606;
+    content: "";
+    top: 19%;
+    right: 39%;
+    height: 4px;
+    width: 130px;   
+}
+
+.liveleft h3{
+    color: #ddd;
+    font-size: 40px;
+    font-weight: 200;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 82px;   
+}
+.livemiddle img{
+padding-top: 186px;
+}
+.liveright img{
+    padding-top: 190px;
+}
+.matchflex{
+    display: flex;
+    column-gap: 120px;
+}
+.matchiteamleft{
+    width: 40%;
+}
+.matchiteammiddle{
+    width: 20% ; 
+}
+.matchiteamright{
+    width: 40% ;
+}
+
+.matchiteamleftOne{
+    height: 115px;
+    width: 430px;
+    background: #222121;
+    margin-top: 142px;
+    margin-left: 80px;
+    border-radius: 0% 0% 30% 0%;
+    
+}
+.matchiteamleftOne{
+    display: flex;
+    align-items: center;
+    column-gap: 127px;
+}
+.matchiteamTime p {
+    color: #ddd;
+    width: 200px;
+    font-size: 20px;
+    font-weight: 100;
+    margin-top: 62px;
+    margin-left: 50px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.matchiteamTime h3 {
+    color: #ddd;
+    font-size: 50px;
+    font-weight: 50;
+    margin-top :81px;
+    margin-left: 70px;
+    font-family: "Bebas Neue", sans-serif;
+}
+.matchiteammRight{
+   height: 115px;
+    width: 430px;
+    background: #222121;
+    margin-top: 142px; 
+    margin-right: 30px; 
+     border-radius: 0% 0% 0% 30%;
+}
+.matchiteamleftOne h3 {
+color: #ddd;
+font-size: 30px;
+font-weight: 300;
+font-family: "Bebas Neue", sans-serif;
+}
+.matchiteammRight{
+    display: flex;
+    align-items: center;
+    column-gap: 127px;
+}
+.matchiteammRight h3{
+color: #ddd;
+font-size: 30px;
+font-weight: 300;
+font-family: "Bebas Neue", sans-serif;  
+margin-left: 19px;
+}
+/* matchiteam :end */
+/* topPart :start */
+#topPart{
+    padding-top: 100px;
+    padding-bottom: 91px;
+    background:#191919;
+}
+
+
+.headline h3{
+    margin-left: auto;
+    text-align: end;
+    width: 400px;
+    color:#ddd;
+    font-size: 35px;
+    font-weight: 200;
+    line-height: 50px;
+    letter-spacing: 5%;
+    font-family: "Bebas Neue", sans-serif;
+    margin-bottom: 88px;
+    
+}
+.headline h3{
+    position: relative;
+}
+.headline h3 span::before{
+    position: absolute;
+    background: #ef0606;
+    content: "";
+    bottom: 15%;
+    right: 20%;
+    height: 4px;
+    width: 130px;
+}
+.topflex{
+display: flex;    
+}
+.topPartOne{
+    width: 25%;
+}
+.topParttwo{
+    width: 25%;
+}
+.topPartthree{
+    width: 25%;
+}
+.topPartfour{
+    width: 25%;
+}
+.catalog{
+  padding-top: 60px;
+
+}
+/* wePart start */
+#wePart{
+    padding-top: 100px;
+    padding-bottom: 90px;
+    background: #121212;
+}
+.wePart h3{
+    align-items: center;
+    color: #ddd;
+    font-size: 40px;
+    font-weight: 200;
+    font-family: "Bebas Neue", sans-serif;
+    padding-bottom: 82px;
+    position: relative;
+    width: 318px;
+}
+.wePart h3 span::before{
+    position: absolute;
+    background: #ef0606;
+    content: "";
+    top: 46%;
+    right: 5%;
+    height: 4px;
+    width: 130px; 
+}
+
+/* wePart end */
+#meetPart{
+    padding-top:100px ;
+    padding-bottom: 68px ;
+    background: #191919;
+}
+.meet h3{
+    margin-left: auto;
+    text-align: end;
+    width: 400px;
+    color:#ddd;
+    font-size: 35px;
+    font-weight: 200;
+    line-height: 50px;
+    letter-spacing: 5%;
+    font-family: "Bebas Neue", sans-serif;
+    margin-bottom: 40px;
+    position: relative;
+}
+.meet h3 span::after{
+    position: absolute;
+    background: #ef0606;
+    content: "";
+    top: 82%;
+    right: 25%;
+    height: 4px;
+    width: 130px;
+}
+
+
+
